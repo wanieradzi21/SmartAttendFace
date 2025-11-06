@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "788685407639",
+    "project_id": "smart-attendface-5e956",
+    "storage_bucket": "smart-attendface-5e956.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:788685407639:android:d98c357de1a1f810c430d2",
+        "android_client_info": {
+          "package_name": "com.example.smart_attendface"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0rXxc9-N-syCi4OV9ZUHH8mQz2iazRn0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
